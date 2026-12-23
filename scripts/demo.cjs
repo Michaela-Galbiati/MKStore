@@ -1,0 +1,8 @@
+const fs = require('node:fs')
+const path = require('node:path')
+const { spawn } = require('node:child_process')
+const local = path.resolve(__dirname,'../db/demo.local.json')
+if (!fs.existsSync(local)) fs.copyFileSync(path.resolve(__dirname,'../db/demo.json'),local)
+const server = spawn(process.execPath,[require.resolve('json-server/lib/cli/bin.js'),'--host','localhost','--port','3000',local],{stdio:'inherit'})
+server.on('exit',code=>{process.exitCode=code??1})
+for(const signal of ['SIGINT','SIGTERM']) process.on(signal,()=>server.kill(signal))
