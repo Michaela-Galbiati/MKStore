@@ -17,3 +17,13 @@ jobs:
       - run: npm ci --legacy-peer-deps
       - run: npm test
       - run: npm run build
+      - run: |
+          find dist -type f -printf '%P\t%s\n' | sort > artifact-manifest.tsv
+          cat artifact-manifest.tsv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mkstore-dist
+          path: |
+            dist/
+            artifact-manifest.tsv
+          retention-days: 7

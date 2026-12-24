@@ -1,0 +1,1 @@
+<template><main id="main" class="shell"><section class="card empty"><h1>Página não encontrada</h1><p>O endereço não corresponde a uma página do protótipo.</p><router-link class="primary" to="/">Voltar ao início</router-link></section></main></template>
