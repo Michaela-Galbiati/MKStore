@@ -5,6 +5,7 @@
 </div>
 </template>
 <script setup>
+/* global defineProps */
 import {artwork,catalogGroups as groups} from '../../domain/store.mjs'
 import {catalog} from '../../domain/atelier'
 const props=defineProps({choices:{type:Object,required:true},compact:{type:Boolean,default:false},ratio:{type:String,default:'4 / 3'}})
