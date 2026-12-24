@@ -10,6 +10,6 @@
 <script setup>
 import PanelPreview from '../components/atelier/PanelPreview.vue'
 import {models,money,defaultChoices} from '../domain/atelier.mjs'
-import {catalog} from '../domain/atelier'
+import {catalog} from '../domain/atelier.js'
 const choices=defaultChoices(catalog)
 </script>

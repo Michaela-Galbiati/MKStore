@@ -10,7 +10,7 @@
 </template>
 <script setup>
 import {computed,ref} from 'vue'
-import {atelier} from '../domain/atelier'
+import {atelier} from '../domain/atelier.js'
 import {money,total} from '../domain/atelier.mjs'
 import {statuses} from '../domain/store.mjs'
 const filter=ref('')

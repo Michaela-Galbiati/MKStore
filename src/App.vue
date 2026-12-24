@@ -11,7 +11,7 @@
 <script setup>
 import {watch,nextTick} from 'vue'
 import {useRoute} from 'vue-router'
-import {cartQuantity,storageAvailable} from './domain/atelier'
+import {cartQuantity,storageAvailable} from './domain/atelier.js'
 const route=useRoute()
 function skip(){const main=document.getElementById('main');if(main){main.setAttribute('tabindex','-1');main.focus()}}
 watch(()=>route.fullPath,()=>nextTick(()=>{const el=document.getElementById('main');if(el){el.setAttribute('tabindex','-1');el.focus({preventScroll:true})}}))
@@ -21,4 +21,9 @@ watch(()=>route.fullPath,()=>nextTick(()=>{const el=document.getElementById('mai
 @media(max-width:850px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.workspace,.hero{grid-template-columns:1fr}.hero{gap:1rem}.nav-inner{align-items:flex-start}.nav-inner nav{width:100%}}
 @media(max-width:480px){.three,.four{grid-template-columns:1fr}.line{grid-template-columns:1fr}.line .composition{max-width:220px}.actions .primary,.actions .secondary{max-width:100%}}
+
+/* Material-led editorial shop: square architectural lines, walnut ink and mineral neutrals. */
+:root{background:#f4f0e9;color:#292b24;--accent:#394739;--line:#d6cfc1;--muted:#675e52;font-family:Arial,Helvetica,sans-serif}
+.topbar{background:#fcfaf5;border-bottom:1px solid #d6cfc1}.nav-inner{min-height:76px}.brand{font-family:Georgia,serif;font-size:1.3rem;letter-spacing:.15em}.mark{border-radius:0;background:#394739;letter-spacing:.05em;padding:.65rem}.topbar nav a{border-radius:0;letter-spacing:.02em;font-weight:500}.topbar nav .router-link-active{background:transparent;border-bottom:2px solid #394739;color:#394739}.shell{padding-top:2rem}.hero{background:#332c23;color:#fbf5e8;border-radius:0;min-height:470px;grid-template-columns:1fr minmax(0,1.1fr);padding:clamp(1.5rem,5vw,4rem);gap:3rem}.hero .eyebrow{color:#d6c3a4}.hero h1{font-weight:400;letter-spacing:-.035em}.hero p{color:#e6d6bd;max-width:420px}.hero .primary{background:#e4d6b8;border-color:#e4d6b8;color:#332c23}.hero .secondary{background:transparent;border-color:#d6c3a4;color:#fbf5e8}.hero-art{background:#c6b49c;border:1px solid #e1d0b3;border-radius:0;padding:1.25rem;box-shadow:0 15px 30px #0004}.hero-art>span{color:#443a2d}.card{border-radius:0;background:#fbf9f3;padding:1.3rem}.primary,.secondary{border-radius:0;font-weight:600;letter-spacing:.015em}.pill{border-radius:0;background:#e7dfd0;color:#443a2d}.product{border:0;background:transparent;border-bottom:1px solid #b7aa94;padding:0 0 1.5rem}.product h2{font:400 2rem/1.05 Georgia,serif}.product .canvas{aspect-ratio:1;background:#d8cbbb;border-radius:0}.product .primary,.product .secondary{width:100%}.step{background:transparent;border:0;border-top:1px solid #b7aa94;padding:1rem 0}.step .number{font:400 2.2rem Georgia,serif;color:#8a7353}.step h3{font:400 1.4rem Georgia,serif}.notice{border-radius:0;background:#efe8da;border-color:#d6cfc1;color:#665747}.workspace>aside{border-top:4px solid #394739}.footer{background:#332c23;color:#d9cbb5;min-height:100px}.section-heading .eyebrow{color:#836b4a}.section-heading h1,.section-heading h2{font-weight:400;letter-spacing:-.025em}.line{border-bottom:1px solid #d6cfc1}.specs div{border-color:#d6cfc1}.empty{border:1px solid #d6cfc1;background:#fbf9f3}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;gap:1.5rem}.hero-art{padding:.8rem}.nav-inner{min-height:0}.topbar nav a{padding:.55rem .4rem}.shell{padding-top:1rem}}
 </style>

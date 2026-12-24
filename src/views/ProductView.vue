@@ -9,7 +9,7 @@
 import {computed} from 'vue'
 import {useRoute} from 'vue-router'
 import {modelBySlug,money,defaultChoices} from '../domain/atelier.mjs'
-import {catalog} from '../domain/atelier'
+import {catalog} from '../domain/atelier.js'
 import PanelPreview from '../components/atelier/PanelPreview.vue'
 const route=useRoute(),model=computed(()=>modelBySlug(route.params.slug)),choices=defaultChoices(catalog)
 </script>

@@ -8,7 +8,7 @@
 </main>
 </template>
 <script setup>
-import {atelier,cartTotal,cartQuantity} from '../domain/atelier'
+import {atelier,cartTotal,cartQuantity} from '../domain/atelier.js'
 import {modelBySlug,money,lineTotal} from '../domain/atelier.mjs'
 import PanelPreview from '../components/atelier/PanelPreview.vue'
 function change(line,event){const n=Number(event.target.value);if(Number.isInteger(n)&&n>=1&&n<=12)line.quantity=n;event.target.value=line.quantity}

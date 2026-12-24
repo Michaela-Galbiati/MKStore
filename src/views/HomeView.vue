@@ -11,7 +11,7 @@
 </template>
 <script setup>
 import PanelPreview from '../components/atelier/PanelPreview.vue'
-import {catalog} from '../domain/atelier'
+import {catalog} from '../domain/atelier.js'
 import {defaultChoices} from '../domain/atelier.mjs'
 const choices=defaultChoices(catalog)
 const steps=[{title:'Catálogo',copy:'Compare os formatos e escolha o modelo de partida.',to:'/catalogo'},{title:'Personalizar',copy:'Combine texturas, estampas e acabamentos.',to:'/configurador/essencial'},{title:'Meu painel',copy:'Revise as composições no carrinho demonstrativo.',to:'/carrinho'},{title:'Acompanhar',copy:'Confira o histórico das solicitações fictícias.',to:'/pedidos'}]

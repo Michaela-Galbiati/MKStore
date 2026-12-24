@@ -9,7 +9,7 @@
 <script setup>
 import {computed} from 'vue'
 import {useRoute} from 'vue-router'
-import {atelier,setStatus} from '../domain/atelier'
+import {atelier,setStatus} from '../domain/atelier.js'
 import {statuses} from '../domain/store.mjs'
 import {modelBySlug,money,total,lineTotal} from '../domain/atelier.mjs'
 import PanelPreview from '../components/atelier/PanelPreview.vue'

@@ -19,7 +19,7 @@
 <script setup>
 import {computed,ref,watch} from 'vue'
 import {useRoute,useRouter} from 'vue-router'
-import {catalog,draftFor,resetDraft,addConfiguration} from '../domain/atelier'
+import {catalog,draftFor,resetDraft,addConfiguration} from '../domain/atelier.js'
 import {catalogGroups as groups,artwork} from '../domain/store.mjs'
 import {modelBySlug,money} from '../domain/atelier.mjs'
 import PanelPreview from '../components/atelier/PanelPreview.vue'
@@ -31,5 +31,5 @@ function reset(){resetDraft(model.value.slug);quantity.value=1;error.value=''}
 function submit(){try{addConfiguration(model.value.slug,choices.value,quantity.value);router.push('/carrinho')}catch(e){error.value=e.message}}
 </script>
 <style scoped>
-fieldset{border:0;margin:0 0 1.6rem;padding:0;min-width:0}legend{margin-bottom:.65rem;font-weight:700}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:.65rem}.option{display:grid;align-content:start;gap:.5rem;text-align:left;padding:.45rem;background:white;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.8rem;color:inherit;cursor:pointer}.option[aria-pressed=true]{border:2px solid var(--accent);padding:calc(.45rem - 1px);box-shadow:0 0 0 2px #c7e2d5;background:#f0faf5}.option img{width:100%;height:54px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}#quantity{width:85px}.preview{position:sticky;top:1rem}@media(max-width:760px){.preview{position:static;grid-row:1}}
+fieldset{border:0;margin:0 0 1.6rem;padding:0;min-width:0}legend{margin-bottom:.65rem;font-weight:700}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:.65rem}.option{display:grid;align-content:start;gap:.5rem;text-align:left;padding:.45rem;background:white;border:1px solid var(--line);border-radius:0;font:inherit;font-size:.8rem;color:inherit;cursor:pointer}.option[aria-pressed=true]{border:2px solid var(--accent);padding:calc(.45rem - 1px);box-shadow:0 0 0 2px #b6aa94;background:#f0e8d7}.option img{width:100%;height:70px;object-fit:cover;border-radius:0;border:1px solid var(--line)}#quantity{width:85px}.preview{position:sticky;top:1rem}@media(max-width:760px){.preview{position:static;grid-row:1}}
 </style>

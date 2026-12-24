@@ -9,7 +9,7 @@
 <script setup>
 import {ref} from 'vue'
 import {useRouter} from 'vue-router'
-import {atelier,cartTotal,placeDemoOrder} from '../domain/atelier'
+import {atelier,cartTotal,placeDemoOrder} from '../domain/atelier.js'
 import {modelBySlug,money,lineTotal} from '../domain/atelier.mjs'
 const router=useRouter(),confirmed=ref(false),error=ref('')
 function submit(){if(!confirmed.value)return;try{const order=placeDemoOrder();router.replace('/pedidos/'+order.id)}catch(e){error.value=e.message}}

@@ -7,12 +7,12 @@
 <script setup>
 /* global defineProps */
 import {artwork,catalogGroups as groups} from '../../domain/store.mjs'
-import {catalog} from '../../domain/atelier'
+import {catalog} from '../../domain/atelier.js'
 const props=defineProps({choices:{type:Object,required:true},compact:{type:Boolean,default:false},ratio:{type:String,default:'4 / 3'}})
 function art(group){return artwork(group,catalog[group],props.choices[group],process.env.BASE_URL)}
 </script>
 <style scoped>
-.canvas{background:linear-gradient(145deg,#e9e4d8,#f5f1e9);border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;margin:.5rem 0 1rem}
-.panel{width:72%;position:relative;border-radius:4px;overflow:hidden;box-shadow:0 12px 25px #0003;background:#d2c9b8}
+.canvas{background:linear-gradient(145deg,#d0bea3,#ede4d5);border-radius:0;aspect-ratio:4/3;display:grid;place-items:center;margin:.5rem 0 1rem}
+.panel{width:72%;position:relative;border-radius:0;overflow:hidden;box-shadow:0 12px 25px #0003;background:#d2c9b8}
 .panel img{position:absolute;object-fit:cover;width:100%;height:100%}.panel .wood{inset:5%;width:90%;height:90%}.panel .pattern{inset:16%;width:68%;height:68%;box-shadow:0 4px 10px #0003}.compact .canvas{margin:0}
 </style>
