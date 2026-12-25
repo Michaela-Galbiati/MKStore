@@ -17,6 +17,15 @@ jobs:
       - run: npm ci --legacy-peer-deps
       - run: npm test
       - run: npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 --directory dist >/tmp/mkstore-server.log 2>&1 &
+          sleep 2
+          python tests/browser-smoke.py
       - run: |
           find dist -type f -printf '%P\t%s\n' | sort > artifact-manifest.tsv
           cat artifact-manifest.tsv

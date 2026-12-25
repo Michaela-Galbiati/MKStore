@@ -1,7 +1,7 @@
 <template>
 <main id="main" class="shell">
   <div v-if="model">
-    <header class="section-heading"><router-link :to="'/catalogo/'+model.slug">← {{model.name}}</router-link><p class="eyebrow">03 / CONFIGURADOR</p><h1>Monte seu painel {{model.name}}.</h1><p>Escolha as opções e acompanhe a composição em tempo real.</p></header>
+    <header class="section-heading"><router-link :to="'/catalogo/'+model.slug">← {{model.name}}</router-link><p class="eyebrow">03 / CONFIGURADOR</p><h1>Monte seu painel {{model.name}}.</h1><p>Defina madeira, estampa e borda. Veja a composição mudar em tempo real.</p></header>
     <div class="workspace">
       <form class="card" @submit.prevent="submit">
         <fieldset v-for="group in groups" :key="group.key"><legend>{{group.label}}</legend><div class="options">
@@ -11,7 +11,7 @@
         <button type="submit" class="primary full">Adicionar ao carrinho · {{money(model.price)}}/peça</button>
         <p v-if="error" class="notice error" role="alert">{{error}}</p>
       </form>
-      <aside class="card preview" aria-label="Prévia da composição"><p class="eyebrow">SEU PAINEL</p><h2>Prévia ao vivo</h2><PanelPreview :choices="choices"/><p class="muted">Representação ilustrativa. Sua combinação é guardada neste navegador.</p><router-link :to="'/catalogo/'+model.slug">Detalhes do modelo</router-link></aside>
+      <aside class="card preview" aria-label="Prévia da composição"><p class="eyebrow">SEU PAINEL</p><h2>Prévia ao vivo</h2><PanelPreview :choices="choices"/><p class="muted">Representação ilustrativa. Sua combinação é guardada neste navegador.</p><div class="actions"><router-link :to="'/catalogo/'+model.slug">Detalhes do modelo</router-link><router-link to="/showroom">Inspiração no showroom</router-link></div></aside>
     </div>
   </div><div v-else class="card"><h1>Modelo não encontrado</h1><router-link to="/catalogo">Voltar ao catálogo</router-link></div>
 </main>

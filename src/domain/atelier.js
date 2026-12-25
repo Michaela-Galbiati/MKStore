@@ -12,9 +12,9 @@ export const cartTotal=computed(()=>total(atelier.cart))
 export function sampleFor(slug){
   const sample=defaultChoices(catalog)
   const option=(key,index)=>catalog[key][index].title
-  if(slug==='essencial')return {...sample,estampas:option('estampas',6),bordacores:option('bordacores',1)}
-  if(slug==='classico')return {...sample,madeiras:option('madeiras',2),estampas:option('estampas',3),bordacores:option('bordacores',6)}
-  if(slug==='colecao')return {...sample,madeiras:option('madeiras',6),estampas:option('estampas',7),bordacores:option('bordacores',2)}
+  if(slug==='essencial')return {...sample,estampas:option('estampas',8),bordacores:option('bordacores',11)}
+  if(slug==='classico')return {...sample,madeiras:option('madeiras',2),estampas:option('estampas',9),bordacores:option('bordacores',10)}
+  if(slug==='colecao')return {...sample,madeiras:option('madeiras',1),estampas:option('estampas',10),bordacores:option('bordacores',8)}
   return sample
 }
 export function draftFor(slug){if(!atelier.drafts[slug])atelier.drafts[slug]=sampleFor(slug);return atelier.drafts[slug]}

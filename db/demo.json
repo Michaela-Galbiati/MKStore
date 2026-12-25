@@ -74,6 +74,18 @@
       {
         "id": 8,
         "title": "Estampa florida"
+      },
+      {
+        "id": 9,
+        "title": "Linho areia"
+      },
+      {
+        "id": 10,
+        "title": "Sombra mineral"
+      },
+      {
+        "id": 11,
+        "title": "Trama cacau"
       }
     ],
     "bordacores": [
@@ -108,6 +120,22 @@
       {
         "id": 8,
         "title": "azul"
+      },
+      {
+        "id": 9,
+        "title": "Café"
+      },
+      {
+        "id": 10,
+        "title": "Nogueira"
+      },
+      {
+        "id": 11,
+        "title": "Caramelo"
+      },
+      {
+        "id": 12,
+        "title": "Areia"
       }
     ]
   },

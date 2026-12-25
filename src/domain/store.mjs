@@ -1,7 +1,7 @@
 export const catalogGroups = [
   {key:'madeiras', label:'1. Madeira', files:['madclara.jpg','madescura.jpg','madmarron.jpg','madbranca.jpg','madcolorido.jpg','madcoloridahorizontal.jpg','madrustica.jpg','madcinza.jpg','madamrela.jpg','madpedaços.jpg']},
-  {key:'estampas', label:'2. Estampa', files:['desenhorosa.jpg','desenhoamarelo.jpg','desenholaranja.jpg','desenhovitral.jpg','desenhoestrela.jpg','desenhojoy.jpg','desenhobranco.jpg','desenhoflor.jpg']},
-  {key:'bordacores', label:'3. Cor da borda', files:['rosa.jpg','preto.jpg','branco.jpg','laranja.jpg','amarelo.jpg','roxo.jpg','verde.jpg','azul.jpg']}
+  {key:'estampas', label:'2. Estampa', files:['desenhorosa.jpg','desenhoamarelo.jpg','desenholaranja.jpg','desenhovitral.jpg','desenhoestrela.jpg','desenhojoy.jpg','desenhobranco.jpg','desenhoflor.jpg','linho-areia.svg','sombra-mineral.svg','trama-cacau.svg']},
+  {key:'bordacores', label:'3. Cor da borda', files:['rosa.jpg','preto.jpg','branco.jpg','laranja.jpg','amarelo.jpg','roxo.jpg','verde.jpg','azul.jpg','borda-cafe.svg','borda-nogueira.svg','borda-caramelo.svg','borda-areia.svg']}
 ]
 export const statuses = ['Solicitado','Em produção','Cancelado']
 export const storageKey = 'mkstore-demo-orders-v1'

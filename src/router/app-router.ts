@@ -2,6 +2,8 @@ import {createRouter,createWebHashHistory,RouteRecordRaw} from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 const routes:Array<RouteRecordRaw>=[
   {path:'/',name:'home',component:HomeView,meta:{title:'Ateliê digital'}},
+  {path:'/showroom',name:'showroom',component:()=>import('../views/ShowroomView.vue'),meta:{title:'Showroom'}},
+  {path:'/materiais',name:'materials',component:()=>import('../views/MaterialsView.vue'),meta:{title:'Materiais'}},
   {path:'/catalogo',name:'catalog',component:()=>import('../views/CatalogView.vue'),meta:{title:'Catálogo'}},
   {path:'/catalogo/:slug',name:'product',component:()=>import('../views/ProductView.vue'),meta:{title:'Modelo'}},
   {path:'/configurador/:slug',name:'configurator',component:()=>import('../views/ConfiguratorView.vue'),meta:{title:'Configurador'}},
